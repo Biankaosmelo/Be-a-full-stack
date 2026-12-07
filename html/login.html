@@ -6,45 +6,55 @@
     <meta charset="UTF=8">
     <meta nome="viewport" content="widht=device-width, initial-scale=1.0">
     <title>Página de Login</title>
-    <link rel="stylesheet" href="C:\Users\AULA\Downloads\Loja\Loja\css\login.css">
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\back-end\css\Login.css">
 </head>
 
 <body>
     <header>
-        <h1>Faça seu Login</h1>
+        <div class="center-title">
+            <h1>Faça seu Login</h1>
+        </div>
     </header>
 
+    <br>
+
     <main>
-        <img src="../img/LogoBaleia.png" alt="Logo da empresa" width="200">
+        <div class="center-title">
+            <img src="../img/LogoBaleia.png" alt="Logo da empresa" width="150">
+        </div>
+
+        <div class="center-title">
+            <h2>Digite os seus dados</h2>
+        </div>
 
         <fieldset>
-            <legend>Dado de acesso</legend>
 
             <div>
 
                 <p>
                     <label for="email">E-mail:</label><br>
-                    <input type="password" id="email" placeholder="aluno@exemplo.com" autocomplete="username" required><br>
+                    <input type="email" id="email" placeholder="aluno@exemplo.com" autocomplete="username"
+                        required><br>
                 </p>
 
                 <p>
                     <label for="Senha">Senha:</label><br>
-                    <input type="password" id="Senha" required><br>
-                </p>
-         
-                <p>
-                    <a href="recuperar_senha.html">Recuperar senha</a>
+                    <input type="password" id="Senha" placeholder="Digite sua senha" required><br>
                 </p>
 
                 <p>
-                    <button type="submit">Enviar</button>
+                    <a href="C:\Users\AULA\Desktop\back-end\html\RecuperarSenha.html">Recuperar senha</a>
+                </p>
+
+                <p>
+                    <button onclick="window.location.href='CadastroDeProduto.html'">Enviar</button>
                 </p>
 
             </div>
         </fieldset>
     </main>
     <footer>
-        
+
     </footer>
 </body>
 
